@@ -1,0 +1,9 @@
+Package: com.noliquidglass.tweak
+Name: NoLiquidGlass
+Version: 1.0.0
+Architecture: iphoneos-arm64
+Description: Generic blacklist tweak: blocks Facet force Liquid Glass keys inside the injected app only.
+Maintainer: NoLiquidGlass
+Author: NoLiquidGlass
+Section: Tweaks
+Depends: mobilesubstrate (>= 0.9.5000) | ellekit
