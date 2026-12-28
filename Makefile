@@ -5,10 +5,10 @@ FINALPACKAGE = 1
 
 include $(THEOS)/makefiles/common.mk
 
-TWEAK_NAME = NoLiquidGlass
+TWEAK_NAME = NoLiquidGlassDark
 
-NoLiquidGlass_FILES = Tweak.xm
-NoLiquidGlass_CFLAGS = -fobjc-arc -Wno-deprecated-declarations -Wno-unused-function
-NoLiquidGlass_FRAMEWORKS = Foundation CoreFoundation
+NoLiquidGlassDark_FILES = Tweak.xm
+NoLiquidGlassDark_CFLAGS = -fobjc-arc -Wno-deprecated-declarations -Wno-unused-function
+NoLiquidGlassDark_FRAMEWORKS = Foundation CoreFoundation UIKit WebKit
 
 include $(THEOS_MAKE_PATH)/tweak.mk

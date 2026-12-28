@@ -9,7 +9,7 @@ workflows:
     steps:
     - git-clone@8: {}
     - script@1:
-        title: Build NoLiquidGlass
+        title: Build NoLiquidGlassDark
         inputs:
         - content: |-
             #!/usr/bin/env bash
@@ -29,8 +29,8 @@ workflows:
             make package FINALPACKAGE=1 THEOS_PACKAGE_SCHEME=rootless
             mkdir -p dist
             cp -f packages/*.deb dist/ || true
-            DYLIB_PATH="$(find .theos -name 'NoLiquidGlass.dylib' -type f | head -n 1)"
-            cp -f "$DYLIB_PATH" dist/NoLiquidGlass.dylib
+            DYLIB_PATH="$(find .theos -name 'NoLiquidGlassDark.dylib' -type f | head -n 1)"
+            cp -f "$DYLIB_PATH" dist/NoLiquidGlassDark.dylib
             ls -la dist/
     - deploy-to-bitrise-io@2:
         inputs:

@@ -1,9 +1,9 @@
-Package: com.noliquidglass.tweak
-Name: NoLiquidGlass
-Version: 1.0.0
+Package: com.noliquidglassdark.tweak
+Name: NoLiquidGlassDark
+Version: 2.0.0
 Architecture: iphoneos-arm64
-Description: Generic blacklist tweak: blocks Facet force Liquid Glass keys inside the injected app only.
-Maintainer: NoLiquidGlass
-Author: NoLiquidGlass
+Description: Always-on Liquid Glass blacklist tweak combined with 3-state Dark Mode (Off / Scheduled / Force Dark) and 3-finger long-press settings panel.
+Maintainer: NoLiquidGlassDark
+Author: NoLiquidGlassDark
 Section: Tweaks
 Depends: mobilesubstrate (>= 0.9.5000) | ellekit
