@@ -89,11 +89,11 @@ static BOOL NLGIsBlockedCFKey(CFStringRef key) {
         }
     }
     if (!hasBlocked) return result;
-    CFMutableDictionaryRef mutable = CFDictionaryCreateMutableCopy(kCFAllocatorDefault, 0, result);
+    CFMutableDictionaryRef mutableDict = CFDictionaryCreateMutableCopy(kCFAllocatorDefault, 0, result);
     CFRelease(result);
-    CFDictionarySetValue(mutable, CFSTR("com.apple.SwiftUI.IgnoreSolariumLinkedOnCheck"), kCFBooleanFalse);
-    CFDictionarySetValue(mutable, CFSTR("com.apple.SwiftUI.IgnoreSolariumOptOut"), kCFBooleanFalse);
-    return mutable;
+    CFDictionarySetValue(mutableDict, CFSTR("com.apple.SwiftUI.IgnoreSolariumLinkedOnCheck"), kCFBooleanFalse);
+    CFDictionarySetValue(mutableDict, CFSTR("com.apple.SwiftUI.IgnoreSolariumOptOut"), kCFBooleanFalse);
+    return mutableDict;
 }
 
 %end
